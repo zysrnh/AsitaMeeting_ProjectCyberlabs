@@ -72,7 +72,7 @@ class UserResource extends Resource
 
                 TextColumn::make('roles.name')
                     ->label('Roles')
-                    ->formatStateUsing(fn($state) => implode(', ', $state ?? [])),
+                    ->badge(),
 
                 TextColumn::make('created_at')
                     ->dateTime()

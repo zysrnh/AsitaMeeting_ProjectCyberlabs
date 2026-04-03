@@ -426,7 +426,7 @@ export default function AsitaRegistration() {
                   </div>
                   <div className="field">
                     <label className="field-lbl">Website</label>
-                    <input type="url" name="website" value={data.website} onChange={handleChange} placeholder="www.perusahaan.com" className="field-inp" />
+                    <input type="text" name="website" value={data.website} onChange={handleChange} placeholder="www.perusahaan.com" className="field-inp" />
                   </div>
                 </div>
                 <div className="field" style={{ marginBottom: 44 }}>
