@@ -236,7 +236,7 @@ export default function AsitaRegistration() {
         @media (max-width: 640px) { .form-card { padding: 32px 20px; } }
 
         .section-title {
-          font-size: 8px; font-weight: 900; letter-spacing: 0.5em; text-transform: uppercase;
+          font-size: 18px; font-weight: 900; letter-spacing: 0.35em; text-transform: uppercase;
           color: #FBBF24; margin-bottom: 36px;
           display: flex; align-items: center; gap: 14px;
         }
@@ -244,16 +244,16 @@ export default function AsitaRegistration() {
 
         /* ─── INPUTS ─── */
         .field { margin-bottom: 24px; }
-        .field-lbl { display: block; font-size: 7.5px; font-weight: 900; letter-spacing: 0.35em; text-transform: uppercase; color: rgba(255,255,255,0.45); margin-bottom: 8px; }
+        .field-lbl { display: block; font-size: 14px; font-weight: 900; letter-spacing: 0.25em; text-transform: uppercase; color: rgba(255,255,255,0.85); margin-bottom: 12px; }
         .field-inp {
           width: 100%; padding: 15px 18px;
           background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.14);
-          color: #fff; font-size: 14px; font-weight: 500; font-family: 'Poppins', sans-serif;
+          color: #fff; font-size: 15px; font-weight: 600; font-family: 'Poppins', sans-serif;
           transition: all 0.25s ease; -webkit-appearance: none;
         }
-        .field-inp::placeholder { color: rgba(255,255,255,0.22); font-weight: 400; }
+        .field-inp::placeholder { color: rgba(255,255,255,0.4); font-weight: 400; }
         .field-inp:focus { outline: none; background: rgba(251,191,36,0.05); border-color: rgba(251,191,36,0.5); box-shadow: 0 0 0 3px rgba(251,191,36,0.07); color: #fff; }
-        .field-err { font-size: 10px; font-weight: 700; color: #FCA5A5; margin-top: 5px; }
+        .field-err { font-size: 12px; font-weight: 700; color: #FCA5A5; margin-top: 5px; }
 
         .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
         @media (max-width: 580px) { .grid2 { grid-template-columns: 1fr; } }
@@ -270,7 +270,7 @@ export default function AsitaRegistration() {
         .comm-card.sel { border-color: #FBBF24; background: rgba(251,191,36,0.06); box-shadow: 0 0 30px rgba(251,191,36,0.1); }
         .comm-letter { font-size: 40px; font-weight: 900; color: rgba(255,255,255,0.15); transition: all 0.3s; }
         .comm-card.sel .comm-letter { color: #FBBF24; text-shadow: 0 0 24px rgba(251,191,36,0.4); }
-        .comm-lbl { font-size: 8px; font-weight: 900; letter-spacing: 0.35em; text-transform: uppercase; color: rgba(255,255,255,0.25); transition: color 0.3s; }
+        .comm-lbl { font-size: 13px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: rgba(255,255,255,0.5); transition: color 0.3s; }
         .comm-card.sel .comm-lbl { color: #FBBF24; }
 
         /* ─── BUTTONS ─── */
@@ -278,8 +278,8 @@ export default function AsitaRegistration() {
         .btn-primary {
           flex: 1; padding: 18px 28px;
           background: #104097; border: 1px solid rgba(255,255,255,0.1);
-          color: #fff; font-size: 10px; font-weight: 900;
-          letter-spacing: 0.25em; text-transform: uppercase;
+          color: #fff; font-size: 14px; font-weight: 700;
+          letter-spacing: 0.1em; text-transform: uppercase;
           cursor: pointer; transition: all 0.25s ease;
           display: flex; align-items: center; justify-content: center; gap: 10px;
           font-family: 'Poppins', sans-serif; position: relative; overflow: hidden;
@@ -296,8 +296,8 @@ export default function AsitaRegistration() {
         .btn-secondary {
           flex: 1; padding: 18px 28px;
           background: transparent; border: 1px solid rgba(255,255,255,0.12);
-          color: rgba(255,255,255,0.5); font-size: 10px; font-weight: 900;
-          letter-spacing: 0.25em; text-transform: uppercase;
+          color: rgba(255,255,255,0.8); font-size: 14px; font-weight: 700;
+          letter-spacing: 0.1em; text-transform: uppercase;
           cursor: pointer; transition: all 0.25s ease;
           display: flex; align-items: center; justify-content: center; gap: 10px;
           font-family: 'Poppins', sans-serif;
